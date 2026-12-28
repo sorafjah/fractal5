@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>フラクタル３D｜どこまでも 同じ形</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="description" content="立体のフラクタル図形を、回したり、近づいたり、中へもぐったりして楽しむ3Dアプリ。">
+<meta name="theme-color" content="#16242f">
+<meta property="og:type" content="website"><meta property="og:title" content="フラクタル３D"><meta property="og:description" content="近づいても、近づいても、同じ形。立体のフラクタルを指で回して、中へもぐれる3Dアプリ。">
+<meta property="og:url" content="https://sorafjah.github.io/fractal5/"><meta property="og:image" content="https://sorafjah.github.io/fractal5/ogp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316242f'/%3E%3Cpath d='M16 5 27 25H5Z' fill='%23f0a04e'/%3E%3Cpath d='M10.500 15h11L16 25Z' fill='%2316242f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261229a">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<!-- build 2026-12-29 a -->
+<canvas id="view" aria-label="フラクタルの立体"></canvas>
+<svg id="mark" aria-hidden="true"><circle r="10"/></svg>
+<div id="ui">
+  <header>
+    <div id="title"><h1></h1><p id="now" role="status" aria-live="polite"></p></div>
+    <button id="ruby" class="sq txt" aria-pressed="true"><span>ふりがな</span></button>
+    <button id="mute" class="sq" aria-label="音"></button>
+    <button id="help" class="sq" aria-label="つかいかた">？</button>
+  </header>
+  <nav id="shapes" aria-label="形をえらぶ"></nav>
+  <div id="zoom">
+    <button id="zin"></button><button id="zout"></button><button id="reset"></button><button id="auto" aria-pressed="false"></button>
+  </div>
+  <div id="cmp" hidden><canvas width="320" height="320"></canvas><p></p></div>
+  <footer>
+    <section id="levels"><div class="cap"></div><div class="row"></div></section>
+    <div id="dives"><button id="up" hidden></button><button id="dive"></button></div>
+  </footer>
+  <div id="tip" hidden></div>
+  <div id="ver"></div>
+</div>
+<div id="intro" hidden></div>
+<div id="boot"><p>じゅんびしています…</p></div>
+<script>
+// 読みこめなかったときに、止まったように見せない
+window.addEventListener('error',function(){if(!window.__game){document.getElementById('boot').innerHTML='<p>読みこめませんでした。<br>インターネットに つながっているか たしかめて、もう一度 ひらいてください。</p>';}},true);
+</script>
+<script type="module" src="js/main.js?v=20261229a"></script>
+</body>
+</html>
