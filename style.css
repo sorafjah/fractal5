@@ -73,7 +73,7 @@ footer{position:absolute;left:calc(var(--g) + var(--sl));right:calc(var(--g) + v
   #zoom button{width:112px;min-height:64px}
   footer{flex-direction:column;align-items:center;gap:12px}
   #tip{bottom:calc(var(--g) + var(--sb) + 372px)}
-  #cmp{left:calc(var(--g) + var(--sl));bottom:calc(var(--g) + var(--sb) + 376px)}
+  #cmp{width:156px;left:calc(var(--g) + var(--sl));bottom:calc(var(--g) + var(--sb) + 376px)}
 }
 @media (max-width:600px) and (orientation:portrait){
   :root{--g:8px;--b:46px}body{font-size:14px}
